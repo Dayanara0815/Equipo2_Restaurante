@@ -1,0 +1,68 @@
+.delivery-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.delivery-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    padding: 30px;
+    width: 100%;
+    max-width: 350px;
+    border-top: 8px solid #fb8c00;
+    text-align: center;
+}
+
+.delivery-icon {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.delivery-card h2 {
+    color: #333;
+    margin: 0 0 15px 0;
+}
+
+.delivery-welcome {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.delivery-input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.delivery-input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.delivery-input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.delivery-btn {
+    width: 100%;
+    background: #fb8c00;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.delivery-btn:hover {
+    background: #e67e22;
+}
